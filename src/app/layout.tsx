@@ -18,15 +18,15 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kirkit — Offline-First Cricket Scoring & Career Stats",
+  title: "Kirkit - Offline-First Cricket Scoring & Career Stats",
   description:
-    "Ball-by-ball scoring, wagon wheels, live shareable scorecards, PDF exports, and verified career stats — even when your ground has zero signal.",
+    "Ball-by-ball scoring, wagon wheels, live shareable scorecards, PDF exports, and verified career stats, even when your ground has zero signal.",
   icons: {
     icon: "/kirkit.webp",
     apple: "/kirkit.webp",
   },
   openGraph: {
-    title: "Kirkit — Score every ball. Wherever you play.",
+    title: "Kirkit - Score every ball. Wherever you play.",
     description:
       "Offline-first cricket scoring and career-stats mobile app built for gully, street, turf, and weekend cricket.",
     type: "website",

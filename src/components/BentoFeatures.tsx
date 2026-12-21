@@ -81,7 +81,7 @@ export function BentoFeatures() {
                 Offline-first scorebook
               </h3>
               <p className="mt-2.5 text-[15.5px] leading-[1.6] text-ink-muted">
-                Local SQLite storage per account — score an entire tournament
+                Local SQLite storage per account. Score an entire tournament
                 with zero signal. Encrypted cloud backup syncs automatically when
                 you reconnect, with keep-both conflict protection so no innings
                 ever gets overwritten.
@@ -216,7 +216,7 @@ export function BentoFeatures() {
               </h3>
               <p className="mt-2.5 text-[15px] leading-[1.6] text-ink/80">
                 Toggle any match public to share a live browser link that
-                refreshes every 5 seconds for friends watching from home — email
+                refreshes every 5 seconds for friends watching from home. Email
                 addresses always stay private.
               </p>
             </div>
@@ -332,7 +332,7 @@ export function BentoFeatures() {
               </h3>
               <p className="mt-2.5 text-[15px] leading-[1.6] text-ink-muted">
                 Generate clean HTML/PDF match scorecards right on your phone and
-                share instantly via WhatsApp, Drive, or Files — no internet
+                share instantly via WhatsApp, Drive, or Files, with no internet
                 required.
               </p>
             </div>

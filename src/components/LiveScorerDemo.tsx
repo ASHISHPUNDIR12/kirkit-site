@@ -406,7 +406,7 @@ export function LiveScorerDemo() {
             <p className="text-[16.5px] sm:text-[17.5px] leading-[1.65] text-ink-muted max-w-[500px]">
               No dropdown mazes. No waiting for a spinning loader mid-over. Tap
               any delivery below and watch strike rotation, bowler figures, run
-              rate, and over chips update instantaneously — just like on the
+              rate, and over chips update instantaneously, just like on the
               ground.
             </p>
 
@@ -633,7 +633,7 @@ export function LiveScorerDemo() {
                     </AnimatePresence>
                     {overEvents.length === 0 && (
                       <span className="text-[12px] text-ink-muted font-medium">
-                        New over ready — tap a ball
+                        New over ready. Tap a ball
                       </span>
                     )}
                   </div>

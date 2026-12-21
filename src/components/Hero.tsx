@@ -166,7 +166,7 @@ export function Hero() {
               className="mt-5 max-w-[540px] text-[16.5px] sm:text-[18px] leading-[1.6] text-mint-muted font-medium"
             >
               Ball-by-ball scoring, wagon wheels, live shareable scorecards, PDF
-              exports, and verified career stats — even when your ground has
+              exports, and verified career stats, even when your ground has
               zero signal.
             </motion.p>
 
@@ -206,7 +206,7 @@ export function Hero() {
             </motion.ul>
           </div>
 
-          {/* Right visual column — floating tilted live phone mockup */}
+          {/* Right visual column - floating tilted live phone mockup */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <motion.div
               initial={{ opacity: 0, y: 32, rotate: 4 }}

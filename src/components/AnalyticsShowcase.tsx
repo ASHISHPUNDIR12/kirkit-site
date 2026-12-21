@@ -408,7 +408,7 @@ export function AnalyticsShowcase() {
             </h3>
             <p className="text-[16px] leading-[1.65] text-ink-muted">
               Filter by batter to see every recorded shot direction across the
-              ground — whether it&rsquo;s a heavy cover drive game or cowshed
+              ground, whether it&rsquo;s a heavy cover drive game or cowshed
               sixes over mid-wicket. Every delivery stays color-coded in
               Kirkit&rsquo;s crisp match palette.
             </p>

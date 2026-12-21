@@ -16,7 +16,7 @@ const STEPS = [
     num: "02",
     icon: Zap,
     title: "Pick Squads & Score",
-    desc: "Set your overs limit, pick opening batters and bowler, and tap every ball offline — zero signal required.",
+    desc: "Set your overs limit, pick opening batters and bowler, and tap every ball offline, with zero signal required.",
   },
   {
     num: "03",
