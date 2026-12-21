@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #f3f6f4;
+  --color-surface: #ffffff;
+  --color-border-soft: #d4e0d9;
+  --color-forest: #102e26;
+  --color-moss: #1c4939;
+  --color-mint-muted: #cbe2d3;
+  --color-ink: #12261f;
+  --color-ink-muted: #4c6057;
+  --color-lime: #c8f35d;
+  --color-lime-border: #9fcc2a;
+  --color-cricket: #1d5c42;
+  --color-field-mint: #dcf0e2;
+  --color-live-bg: #d1f2de;
+  --color-live-border: #8fd4ac;
+  --color-live-text: #0e5233;
+  --color-live-dot: #157a4e;
+  --color-lavender: #e5eafb;
+  --color-coral: #fde5e1;
+  --color-indigo-six: #43559e;
+  --color-wicket-red: #a62d2a;
+  --color-olive-run: #718b3b;
+
+  --font-sans: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", system-ui,
+    -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace,
+    SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f3f6f4;
+    color: #12261f;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f3f6f4;
+    color: #12261f;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #c8f35d;
+    color: #12261f;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.kirkit-card {
+  background-color: #ffffff;
+  border: 1px solid #d4e0d9;
+  box-shadow: 0 5px 16px rgba(18, 38, 31, 0.08);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes live-ping {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+.animate-live-ping {
+  animation: live-ping 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-live-ping {
+    animation: none !important;
+  }
+}
